@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Disease Atlas | Clinical Reference</title>
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    body {
+      background: #f4f6f9;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 10px;
+      font-size: 2.2rem;
+    }
+    .tagline {
+      text-align: center;
+      color: #7f8c8d;
+      font-size: 1.1rem;
+      margin-bottom: 40px;
+    }
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+    .category-btn {
+      display: block;
+      padding: 20px 24px;
+      background: white;
+      color: #2c3e50;
+      text-align: center;
+      font-size: 1.1rem;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+      border: 1px solid #e0e0e0;
+    }
+    .category-btn:hover {
+      background: #3498db;
+      color: white;
+      transform: translateY(-4px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+    .category-btn i {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+      display: block;
+    }
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      color: #95a5a6;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🌍 Disease Atlas</h1>
+    <p class="tagline">A structured clinical reference for students and doctors</p>
+
+    <!-- Category Grid -->
+    <div class="category-grid">
+      <a href="GIT.html" class="category-btn">
+        🩻 Gastrointestinal & Hepatobiliary
+      </a>
+
+      <a href="Cardiovascular.html" class="category-btn">
+        ❤️ Cardiovascular Diseases
+      </a>
+
+      <a href="Respiratory.html" class="category-btn">
+        🫁 Respiratory Diseases
+      </a>
+
+      <a href="Endocrine.html" class="category-btn">
+        🔬 Endocrine & Metabolic
+      </a>
+
+      <a href="Neurological.html" class="category-btn">
+        🧠 Neurological Disorders
+      </a>
+
+      <a href="Infectious.html" class="category-btn">
+        🦠 Infectious Diseases
+      </a>
+
+      <a href="Renal.html" class="category-btn">
+        🩸 Renal & Electrolytes
+      </a>
+
+      <a href="Rheumatology.html" class="category-btn">
+        🧬 Rheumatology
+      </a>
+
+      <a href="Hematology.html" class="category-btn">
+        🩺 Hematology & Oncology
+      </a>
+
+      <a href="Psychiatry.html" class="category-btn">
+        🧠 Psychiatry
+      </a>
+
+      <a href="Dermatology.html" class="category-btn">
+        🧴 Dermatology
+      </a>
+
+      <a href="Musculoskeletal.html" class="category-btn">
+        🦴 Musculoskeletal
+      </a>
+    </div>
+
+    <footer>
+      <p>📘 <strong>Disease Atlas</strong> | For educational use | Updated regularly</p>
+    </footer>
+  </div>
+</body>
+</html>

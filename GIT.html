@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gastrointestinal Diseases - Disease Atlas</title>
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    .category {
+      margin-bottom: 40px;
+    }
+    .category h2 {
+      border-bottom: 3px solid #3498db;
+      padding-bottom: 8px;
+      color: #2980b9;
+      font-size: 1.4rem;
+    }
+    .disease-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 12px;
+      margin-top: 15px;
+    }
+    .disease-btn {
+      display: block;
+      padding: 12px 16px;
+      background: #3498db;
+      color: white;
+      text-align: center;
+      border: none;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: background 0.3s, transform 0.2s;
+    }
+    .disease-btn:hover {
+      background: #2980b9;
+      transform: translateY(-2px);
+    }
+    .rare {
+      background: #95a5a6 !important;
+    }
+    .rare:hover {
+      background: #7f8c8d !important;
+    }
+    .tag {
+      font-size: 0.75rem;
+      padding: 2px 6px;
+      border-radius: 4px;
+      background: #e3f2fd;
+      color: #1565c0;
+      margin-right: 5px;
+    }
+    .tags {
+      margin-top: 6px;
+      font-size: 0.8rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="index.html" style="color: #555; font-size: 0.9rem;">← Back to Index</a>
+
+    <h1>🩻 Gastrointestinal (GIT) Diseases</h1>
+    <p><strong>Welcome to the complete GIT section</strong> of the Disease Atlas. Below are all gastrointestinal and hepatobiliary conditions organized by category. Common diseases are in blue, rare ones in gray.</p>
+
+    <!-- Upper GIT -->
+    <div class="category">
+      <h2>🔹 Upper GIT & Stomach</h2>
+      <div class="disease-grid">
+        <a href="GIT/Gastric_Ulcer.html" class="disease-btn">
+          Gastric Ulcer
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/Duodenal_Ulcer.html" class="disease-btn">
+          Duodenal Ulcer
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/GERD.html" class="disease-btn">
+          GERD
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/Barretts_Esophagus.html" class="disease-btn">
+          Barrett’s Esophagus
+          <div class="tags"><span class="tag">Complication</span></div>
+        </a>
+        <a href="GIT/Chronic_Gastritis.html" class="disease-btn">
+          Chronic Gastritis
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/NSAID_Gastritis.html" class="disease-btn">
+          NSAID-Induced Gastritis
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/H_Pylori_Infection.html" class="disease-btn">
+          H. pylori Infection
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/Esophagitis.html" class="disease-btn">
+          Esophagitis
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/Zollinger_Ellison.html" class="disease-btn rare">
+          Zollinger-Ellison Syndrome
+          <div class="tags"><span class="tag">Rare</span></div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Lower GIT -->
+    <div class="category">
+      <h2>🔹 Lower GIT & Colon</h2>
+      <div class="disease-grid">
+        <a href="GIT/IBS.html" class="disease-btn">
+          Irritable Bowel Syndrome (IBS)
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/IBS_with_Bloating.html" class="disease-btn">
+          IBS with Bloating
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/IBD.html" class="disease-btn">
+          Inflammatory Bowel Disease (IBD)
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/Diverticulitis.html" class="disease-btn">
+          Diverticulitis
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/Diverticulosis.html" class="disease-btn">
+          Diverticulosis
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/Appendicitis.html" class="disease-btn">
+          Appendicitis
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/Hemorrhoids.html" class="disease-btn">
+          Hemorrhoids
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/Colorectal_Cancer.html" class="disease-btn">
+          Colorectal Cancer
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Liver & Biliary -->
+    <div class="category">
+      <h2>🔹 Liver & Biliary Diseases</h2>
+      <div class="disease-grid">
+        <a href="GIT/Hepatitis.html" class="disease-btn">
+          Viral Hepatitis
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/Cirrhosis.html" class="disease-btn">
+          Cirrhosis
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/Ascites.html" class="disease-btn">
+          Ascites
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/Hepatic_Encephalopathy.html" class="disease-btn">
+          Hepatic Encephalopathy
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/NAFLD.html" class="disease-btn">
+          NAFLD / NASH
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/Autoimmune_Hepatitis.html" class="disease-btn">
+          Autoimmune Hepatitis
+          <div class="tags"><span class="tag">Rare</span></div>
+        </a>
+        <a href="GIT/Primary_Biliary_Cholangitis.html" class="disease-btn">
+          Primary Biliary Cholangitis
+          <div class="tags"><span class="tag">Rare</span></div>
+        </a>
+        <a href="GIT/Primary_Sclerosing_Cholangitis.html" class="disease-btn">
+          Primary Sclerosing Cholangitis
+          <div class="tags"><span class="tag">Rare</span></div>
+        </a>
+        <a href="GIT/Wilsons_Disease.html" class="disease-btn rare">
+          Wilson’s Disease
+          <div class="tags"><span class="tag">Rare</span></div>
+        </a>
+        <a href="GIT/Hemochromatosis.html" class="disease-btn rare">
+          Hemochromatosis
+          <div class="tags"><span class="tag">Rare</span></div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Pancreas -->
+    <div class="category">
+      <h2>🔹 Pancreatic Diseases</h2>
+      <div class="disease-grid">
+        <a href="GIT/Acute_Pancreatitis.html" class="disease-btn">
+          Acute Pancreatitis
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/Chronic_Pancreatitis.html" class="disease-btn">
+          Chronic Pancreatitis
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/Pancreatic_Cancer.html" class="disease-btn">
+          Pancreatic Cancer
+          <div class="tags"><span class="tag">Rare</span></div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Infections & Others -->
+    <div class="category">
+      <h2>🔹 Infections & Other GIT Conditions</h2>
+      <div class="disease-grid">
+        <a href="GIT/C_diff.html" class="disease-btn">
+          C. difficile Infection
+          <div class="tags"><span class="tag">Common</span></div>
+        </a>
+        <a href="GIT/SIBO.html" class="disease-btn">
+          Small Intestinal Bacterial Overgrowth
+          <div class="tags"><span class="tag">Less Common</span></div>
+        </a>
+        <a href="GIT/Gastric_Lymphoma.html" class="disease-btn rare">
+          Gastric MALT Lymphoma
+          <div class="tags"><span class="tag">Rare</span></div>
+        </a>
+        <a href="GIT/Esophageal_Cancer.html" class="disease-btn rare">
+          Esophageal Cancer
+          <div class="tags"><span class="tag">Less Common</span></div>
+        </a>
+      </div>
+    </div>
+
+    <footer>
+      <p>📘 Disease Atlas | GIT Section | Total Diseases: 35+ | Last updated: 2025</p>
+    </footer>
+  </div>
+</body>
+</html>
