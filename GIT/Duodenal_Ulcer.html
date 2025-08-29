@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gastric Case with Lab Report</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .lab-report {
+      font-family: 'Courier New', monospace;
+      background: #f0f4f8;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 15px;
+      margin: 15px 0;
+      font-size: 14px;
+      line-height: 1.6;
+      white-space: pre-wrap;
+    }
+    .abnormal {
+      color: #d32f2f;
+      font-weight: bold;
+    }
+    .normal {
+      color: #2e7d32;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="../index.html" style="color: #555; font-size: 0.9rem;">← Back to Index</a>
+
+    <h1>🩺 Clinical Case: Chronic Stomach Pain & Anemia</h1>
+
+    <!-- Patient Case -->
+    <h2>📋 Clinical Presentation</h2>
+    <p><strong>Patient:</strong> 32-year-old male</p>
+    <p><strong>Chief Complaint:</strong> Burning epigastric pain for 3 months, worse at night. Reports fatigue and occasional dark stools.</p>
+    <p><strong>History:</strong> Uses ibuprofen 400mg PRN for headaches. No weight loss. No vomiting.</p>
+    <p><strong>Physical Exam:</strong> Mild epigastric tenderness. No rebound or guarding. Rectal exam: heme-positive brown stool.</p>
+
+    <!-- Diagnosis -->
+    <h2>✅ Diagnosis</h2>
+    <p><strong>Primary:</strong> H. pylori-positive Peptic Ulcer Disease with Iron Deficiency Anemia</p>
+    <p><strong>DDx:</strong> NSAID-induced gastritis, gastric cancer, functional dyspepsia</p>
+
+    <!-- Lab Report -->
+    <h2>🧾 Laboratory Report (Printout Style)</h2>
+    <div class="lab-report">
+==================================================
+           CITY GENERAL HOSPITAL
+          DEPARTMENT OF LABORATORY MEDICINE
+==================================================
+PATIENT:     Ali Mahmoud
+ID:          108472
+AGE:         32Y
+SEX:         M
+ORDERING MD: Dr. N. Hassan (Gastroenterology)
+DATE:        2025-04-05
+TIME:        08:30
+
+--------------------------------------------------
+TEST                        RESULT          FLAG
+--------------------------------------------------
+COMPLETE BLOOD COUNT
+  Hemoglobin (Hgb)          10.2 g/dL       L
+  Hematocrit (Hct)          31.0 %          L
+  RBC Count                 4.0 x10¹²/L     L
+  MCV                       76 fL           L
+  MCH                       25.5 pg         L
+  RDW                       16.8 %          H
+  Platelets                 320 x10⁹/L      N
+  WBC                       6.8 x10⁹/L      N
+
+IRON STUDIES
+  Serum Iron                 38 µg/dL       L
+  TIBC                      445 µg/dL       H
+  Transferrin Saturation     8 %           L
+  Ferritin                   8 ng/mL       L
+
+H. PYLORI TESTING
+  Stool Antigen             POSITIVE
+  IgG Antibody              2.8 U/mL       H
+
+UPPER ENDOSCOPY (REPORT)
+  Findings: 1.5 cm duodenal ulcer with clean base.
+            Biopsies taken from antrum and ulcer edge.
+  CLO Test: Positive (color change at 4 hours)
+
+HISTOPATHOLOGY
+  Gastric Biopsy: Chronic active gastritis with
+                 Helicobacter pylori organisms
+                 identified (Giemsa stain).
+
+==================================================
+INTERPRETATION:
+- Microcytic anemia (low Hgb, low MCV)
+- Low ferritin and transferrin saturation → Iron deficiency
+- Positive H. pylori (stool + CLO + histology)
+- Duodenal ulcer confirmed
+
+RECOMMENDATION:
+1. Start H. pylori eradication therapy
+2. Discontinue NSAIDs
+3. Follow-up CBC in 8 weeks
+==================================================
+    </div>
+
+    <!-- Management -->
+    <h2>💊 Management Plan</h2>
+    <ul>
+      <li><strong>H. pylori Eradication:</strong>
+        <ul>
+          <li>Omeprazole 20mg BID</li>
+          <li>Amoxicillin 1g BID</li>
+          <li>Clarithromycin 500mg BID</li>
+          <li>Duration: 14 days</li>
+        </ul>
+      </li>
+      <li><strong>Iron Replacement:</strong> Ferrous sulfate 325mg daily</li>
+      <li><strong>Lifestyle:</strong> Stop ibuprofen, avoid alcohol, smoking cessation</li>
+      <li><strong>Follow-up:</strong> Repeat stool antigen test 4 weeks after treatment</li>
+    </ul>
+
+    <!-- Clinical Pearls -->
+    <h2>💡 Clinical Pearls</h2>
+    <ul>
+      <li><strong>Dark stools + anemia = suspect GI bleed</strong> — always check hemoccult or endoscopy</li>
+      <li><strong>Microcytic anemia in a man? Think GI blood loss</strong> — colonoscopy if >50 or red flags</li>
+      <li><strong>NSAIDs + H. pylori = Ulcer risk ×10</strong> — avoid both or use PPI cover</li>
+      <li><strong>Ferritin is the best test for iron stores</strong> — even if normal, low-normal suggests deficiency</li>
+    </ul>
+
+    <footer>
+      <p>📘 Disease Atlas | For educational use | Case based on real clinical data</p>
+    </footer>
+  </div>
+</body>
+</html>

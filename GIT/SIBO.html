@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SIBO - Disease Atlas</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+  .lab-report {
+    font-family: 'Courier New', monospace;
+    background: #f0f4f8;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 15px 0;
+    font-size: 14px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <a href="../index.html" style="color: #555; font-size: 0.9rem;">← Back to Index</a>
+
+    <h1>🌀 Small Intestinal Bacterial Overgrowth (SIBO)</h1>
+    <p><em>Case: 42-year-old female with bloating, gas, and diarrhea.</em></p>
+
+    <h2>📋 Clinical Presentation</h2>
+    <p><strong>Patient:</strong> 42-year-old female</p>
+    <p><strong>CC:</strong> Chronic bloating, excessive gas, loose stools for 1 year. Worse after eating.</p>
+    <p><strong>History:</strong> Prior appendectomy. Diagnosed with IBS. No weight loss.</p>
+    <p><strong>Exam:</strong> Distended, tympanic abdomen. No tenderness.</p>
+
+    <h2>✅ Diagnosis</h2>
+    <p><strong>Primary:</strong> SIBO (Hydrogen-Predominant)</p>
+    <p><strong>Risk Factors:</strong> Post-surgical adhesions, motility disorders, PPI use</p>
+
+    <h2>🧾 Lactulose Breath Test Report</h2>
+    <div class="lab-report">
+==================================================
+           CITY GENERAL HOSPITAL
+          DEPARTMENT OF GASTROENTEROLOGY
+==================================================
+PATIENT:     Leila Tariq
+ID:          114235
+AGE:         42Y
+SEX:         F
+TEST:        Lactulose Breath Test
+DATE:        2025-05-04
+
+--------------------------------------------------
+RESULTS:
+  Time (min)    Hydrogen (ppm)    Methane (ppm)
+  0             8                 2
+  60            18                3
+  90            22                4
+  120           32                5
+  150           110               6
+  180           130               7
+
+  **Hydrogen rise >20 ppm from baseline at 90–120 min = POSITIVE**
+
+  Peak Hydrogen: 130 ppm
+  Methane: <10 ppm
+
+==================================================
+DIAGNOSIS:
+- Positive lactulose breath test for SIBO
+- Hydrogen-predominant
+
+RECOMMENDATION:
+1. Rifaximin 550mg TID × 14 days
+2. Low FODMAP diet during and after treatment
+3. Consider prokinetics (e.g., low-dose erythromycin) for recurrence
+==================================================
+    </div>
+
+    <h2>💊 Management</h2>
+    <ul>
+      <li><strong>First-line:</strong> Rifaximin 550mg TID × 14 days (non-absorbed antibiotic)</li>
+      <li><strong>If methane-positive:</strong> Add neomycin or metronidazole</li>
+      <li><strong>Diet:</strong> Low FODMAP, elemental diet (in severe cases)</li>
+      <li><strong>Prokinetics:</strong> Prucalopride or erythromycin BID to prevent recurrence</li>
+      <li><strong>Relapse common</strong> — treat as needed</li>
+    </ul>
+
+    <h2>💡 Clinical Pearls</h2>
+    <ul>
+      <li><strong>SIBO mimics IBS</strong> — test if bloating dominant</li>
+      <li><strong>Hydrogen = diarrhea</strong>; **Methane = constipation** (IBS-C)</li>
+      <li><strong>Jejunal aspirate = gold standard</strong> — but breath test is practical</li>
+      <li><strong>Rifaximin doesn’t alter colonic flora</strong> — preferred over systemic antibiotics</li>
+    </ul>
+
+    <footer>
+      <p>📘 Disease Atlas | GIT & Functional Disorders | Last updated: 2025</p>
+    </footer>
+  </div>
+</body>
+</html>
